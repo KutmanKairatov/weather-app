@@ -1,0 +1,119 @@
+:root {
+  --blue: #4f65df;
+  --blue-soft: #eef0ff;
+  --page: #f6f7fb;
+  --text: #20243a;
+  --muted: #626a80;
+  --line: #e8eaf1;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  background: var(--page);
+  color: var(--text);
+}
+
+.container {
+  width: 100%;
+  max-width: 440px;
+  padding: 26px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(37, 49, 92, 0.08);
+  text-align: center;
+}
+
+.app-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+h1 { font-size: 24px; }
+
+.api-status {
+  padding: 6px 10px;
+  border: 1px solid #dcefe4;
+  border-radius: 999px;
+  background: #f1faf5;
+  color: #2f6b46;
+  font-size: 12px;
+}
+
+.api-status.is-offline {
+  border-color: #f0e1d7;
+  background: #fff8f2;
+  color: #8f5528;
+}
+
+.subtitle {
+  margin: 6px 0 18px;
+  color: var(--muted);
+  font-size: 14px;
+  text-align: left;
+}
+
+.search { display: flex; gap: 8px; }
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+button {
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--blue);
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover { background: #4057d1; }
+button:disabled { opacity: 0.6; cursor: wait; }
+
+input:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+
+#message {
+  min-height: 20px;
+  margin-top: 10px;
+  color: #b03a2e;
+  font-size: 14px;
+}
+
+.result { margin-top: 12px; }
+h2 { font-size: 20px; }
+#icon { margin: 12px 0 4px; font-size: 64px; }
+#temperature { font-size: 48px; font-weight: 700; color: var(--blue); }
+#description { color: var(--muted); }
+
+.details {
+  display: flex;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.details div {
+  flex: 1;
+  padding: 14px;
+  border-radius: 12px;
+  background: var(--blue-soft);
+}
+
+.details b { font-size: 13px; color: var(--muted); }
+.details p { margin-top: 6px; font-size: 18px; }

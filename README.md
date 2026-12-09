@@ -1,0 +1,55 @@
+# Weather App with API Integration
+
+Небольшой сайт, который показывает текущую погоду в выбранном городе. Работает в браузере без сборки и сервера приложения.
+
+## Возможности
+
+- Поиск города по названию (кнопка Search или Enter).
+- Температура, влажность, скорость ветра и состояние погоды с иконкой.
+- Погода в Бишкеке при первом открытии.
+- Последний найденный город сохраняется в `localStorage`.
+- Сообщения о загрузке и ошибках, индикатор подключения к API.
+- Подходит для телефона и компьютера.
+
+## Ссылки
+
+- Website: https://kutmankairatov.github.io/weather-app/
+- Figma: _добавьте ссылку_
+- Presentation: _добавьте ссылку_
+
+## Технологии
+
+HTML, CSS, JavaScript (без фреймворков), Open-Meteo API, GitHub Pages.
+
+## Файлы
+
+- `index.html` — структура страницы;
+- `normalize.css` — сброс стилей браузера;
+- `style.css` — оформление;
+- `script.js` — запросы к API и вывод данных;
+- `.github/workflows/static.yml` — публикация на GitHub Pages.
+
+## Как работает
+
+1. `getWeather(city)` отправляет название города в Geocoding API и получает координаты.
+2. По координатам запрашивается текущая погода.
+3. `showWeather()` выводит данные на страницу.
+4. `getCondition()` превращает код погоды в текст и иконку.
+5. `saveCity()` запоминает последний найденный город.
+
+## Внешний API
+
+[Open-Meteo](https://open-meteo.com/) — для некоммерческого использования ключ не нужен.
+
+- `GET https://geocoding-api.open-meteo.com/v1/search?name={city}&count=1`
+- `GET https://api.open-meteo.com/v1/forecast?latitude={lat}&longitude={lon}&current=temperature_2m,relative_humidity_2m,wind_speed_10m,weather_code`
+
+## Запуск
+
+Откройте `index.html` в браузере или запустите локальный сервер:
+
+```bash
+python -m http.server 8000
+```
+
+Затем откройте `http://localhost:8000`.
