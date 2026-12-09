@@ -15,8 +15,14 @@
 ## Ссылки
 
 - Website: https://kutmankairatov.github.io/weather-app/
-- GitHub: https://github.com/KutmanKairatov/weather-app
-- Presentation: https://claude.ai/artifact/Rc2utBLs4NUs91ybzkXEqd
+- Figma: https://www.figma.com/design/HWNxzNRVXpeZXa2rc72Hji/Weather-App?node-id=1-2
+- Presentation: https://kutmankairatov.github.io/weather-app/presentation.pdf
+
+## QR-коды
+
+| Сайт | Макет Figma | Презентация |
+|:---:|:---:|:---:|
+| <img src="qr-site.png" width="200" alt="QR сайт"> | <img src="qr-figma.png" width="200" alt="QR Figma"> | <img src="qr-presentation.png" width="200" alt="QR презентация"> |
 
 ## Автор
 
