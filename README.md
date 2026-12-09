@@ -4,18 +4,23 @@
 
 ## Возможности
 
-- Поиск города по названию (кнопка Search или Enter).
+- Поиск города по названию латиницей или кириллицей (кнопка Search или Enter).
 - Температура, влажность, скорость ветра и состояние погоды с иконкой.
 - Погода в Бишкеке при первом открытии.
 - Последний найденный город сохраняется в `localStorage`.
 - Сообщения о загрузке и ошибках, индикатор подключения к API.
+- Если API не отвечает 10 секунд, показывается сообщение об ошибке.
 - Подходит для телефона и компьютера.
 
 ## Ссылки
 
 - Website: https://kutmankairatov.github.io/weather-app/
-- Figma: _добавьте ссылку_
-- Presentation: _добавьте ссылку_
+- GitHub: https://github.com/KutmanKairatov/weather-app
+- Presentation: https://claude.ai/artifact/Rc2utBLs4NUs91ybzkXEqd
+
+## Автор
+
+Кайратов Кутман, группа SCA-25A.
 
 ## Технологии
 
@@ -44,12 +49,35 @@ HTML, CSS, JavaScript (без фреймворков), Open-Meteo API, GitHub Pa
 - `GET https://geocoding-api.open-meteo.com/v1/search?name={city}&count=1`
 - `GET https://api.open-meteo.com/v1/forecast?latitude={lat}&longitude={lon}&current=temperature_2m,relative_humidity_2m,wind_speed_10m,weather_code`
 
+## Установка
+
+Нужен только современный браузер и интернет. Библиотеки и API-ключ не нужны.
+
+1. Скачайте проект:
+
+```bash
+git clone https://github.com/KutmanKairatov/weather-app.git
+cd weather-app
+```
+
+Без Git: на странице репозитория нажмите **Code → Download ZIP** и распакуйте архив.
+
 ## Запуск
 
-Откройте `index.html` в браузере или запустите локальный сервер:
+Откройте `index.html` в браузере или запустите локальный сервер (нужен Python):
 
 ```bash
 python -m http.server 8000
 ```
 
 Затем откройте `http://localhost:8000`.
+
+## Как пользоваться
+
+1. Введите название города в поле поиска.
+2. Нажмите **Search** или Enter.
+3. Посмотрите температуру, состояние погоды, влажность и скорость ветра.
+
+## Публикация
+
+При каждом изменении ветки `main` GitHub Actions заново публикует сайт на GitHub Pages.

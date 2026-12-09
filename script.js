@@ -32,7 +32,8 @@ function setApiStatus(text, offline) {
 async function fetchJson(url) {
   let response;
   try {
-    response = await fetch(url);
+    // 10 секундда жооп келбесе, суроону токтотобуз
+    response = await fetch(url, { signal: AbortSignal.timeout(10000) });
   } catch {
     setApiStatus("API unavailable", true);
     throw new Error("No connection. Check your internet.");
@@ -54,8 +55,10 @@ async function getWeather(city) {
 
   try {
     // Биринчи API шаарды жана анын координаталарын табат
+    // Кириллица менен жазылса орусча, болбосо англисче издейбиз
+    const language = /[а-яёңөү]/i.test(city) ? "ru" : "en";
     const geoUrl = "https://geocoding-api.open-meteo.com/v1/search?name="
-      + encodeURIComponent(city) + "&count=1&language=en&format=json";
+      + encodeURIComponent(city) + "&count=1&language=" + language + "&format=json";
     const geoData = await fetchJson(geoUrl);
 
     if (!geoData.results || geoData.results.length === 0) {
